@@ -1,0 +1,15 @@
+{
+  "name": "hyperframes-blog-to-video-skill",
+  "description": "Turn a blog post into a short video, checked against the post.",
+  "owner": {
+    "name": "PalmerFly",
+    "url": "https://github.com/PalmerFly"
+  },
+  "plugins": [
+    {
+      "name": "blog-to-video",
+      "source": "./",
+      "description": "Turn a blog post into a short video, checked against the post."
+    }
+  ]
+}

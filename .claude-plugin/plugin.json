@@ -1,0 +1,12 @@
+{
+  "name": "blog-to-video",
+  "version": "0.1.0",
+  "description": "Turn a blog post into a short video, checked against the post.",
+  "author": {
+    "name": "PalmerFly",
+    "url": "https://github.com/PalmerFly"
+  },
+  "homepage": "https://github.com/PalmerFly/hyperframes-blog-to-video-skill",
+  "repository": "https://github.com/PalmerFly/hyperframes-blog-to-video-skill",
+  "license": "MIT"
+}

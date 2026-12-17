@@ -1,0 +1,50 @@
+{
+  "format": "16:9",
+  "brand": {
+    "background": "#F3EFE6",
+    "ink": "#23201A",
+    "muted": "#645E51",
+    "accent": "#A33B20"
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "text": "1900 was not a leap year",
+      "say": "Nineteen hundred was not a leap year. The rule most of us learn is almost right."
+    },
+    {
+      "type": "stat",
+      "value": "365.2422",
+      "label": "days from one spring to the next",
+      "say": "The Earth takes a bit more than three hundred and sixty-five days to go from one spring to the next."
+    },
+    {
+      "type": "point",
+      "text": "Every 4 years is slightly too often",
+      "label": "It runs about 11 minutes a year too long",
+      "say": "Adding a day every four years makes the calendar slightly too long."
+    },
+    {
+      "type": "list",
+      "text": "So the rule has three parts",
+      "items": [
+        "Divisible by 4: leap year",
+        "Unless divisible by 100",
+        "Unless also divisible by 400"
+      ],
+      "say": "So the rule has three parts. Divisible by four, unless it is divisible by one hundred, unless it is also divisible by four hundred."
+    },
+    {
+      "type": "quote",
+      "text": "A calendar is a promise that spring will arrive in the same month for your grandchildren.",
+      "say": "A calendar is a promise that spring will arrive in the same month for your grandchildren."
+    },
+    {
+      "type": "end",
+      "text": "Read the full post",
+      "label": "Why some century years are not leap years",
+      "say": "Read the full post for the rest."
+    }
+  ],
+  "voice": "af_heart"
+}
