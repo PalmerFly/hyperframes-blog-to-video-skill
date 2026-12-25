@@ -16,6 +16,12 @@ This is the [example post](skills/blog-to-video/examples/leap-years) in this rep
    npx skills add PalmerFly/hyperframes-blog-to-video-skill
    ```
 
+   Or from npm, in your project's folder:
+
+   ```bash
+   npx hyperframes-blog-to-video
+   ```
+
    Or inside Claude Code:
 
    ```
